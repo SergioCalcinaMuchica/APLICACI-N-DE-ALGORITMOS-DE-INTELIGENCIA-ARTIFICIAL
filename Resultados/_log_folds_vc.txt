@@ -1,0 +1,20 @@
+
+----- Fold 1/5  (train=25511, test=6379, HTA en test=633) -----
+  Regresion logistica    acc=0.8995  sens=0.0348  espec=0.9948
+  KNN (k=5)              acc=0.8972  sens=0.0284  espec=0.9929
+
+----- Fold 2/5  (train=25511, test=6379, HTA en test=633) -----
+  Regresion logistica    acc=0.8984  sens=0.0363  espec=0.9934
+  KNN (k=5)              acc=0.8984  sens=0.0363  espec=0.9934
+
+----- Fold 3/5  (train=25512, test=6378, HTA en test=633) -----
+  Regresion logistica    acc=0.8975  sens=0.0237  espec=0.9937
+  KNN (k=5)              acc=0.8954  sens=0.0379  espec=0.9899
+
+----- Fold 4/5  (train=25513, test=6377, HTA en test=632) -----
+  Regresion logistica    acc=0.8984  sens=0.0222  espec=0.9948
+  KNN (k=5)              acc=0.8974  sens=0.0301  espec=0.9929
+
+----- Fold 5/5  (train=25513, test=6377, HTA en test=632) -----
+  Regresion logistica    acc=0.8968  sens=0.0253  espec=0.9927
+  KNN (k=5)              acc=0.8931  sens=0.0269  espec=0.9883

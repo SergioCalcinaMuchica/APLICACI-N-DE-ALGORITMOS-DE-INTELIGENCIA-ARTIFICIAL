@@ -1,0 +1,19 @@
+============================================================
+RESULTADOS - KNN
+============================================================
+
+Parametros:
+  k (vecinos) ............ 5
+  Particion .............. 80% train / 20% test (estratificada)
+  Normalizacion .......... min-max (parametros del train)
+  Distancia .............. euclidiana
+
+Evaluacion sobre el conjunto de PRUEBA (6379 registros):
+  Matriz de confusion
+                 pred=1   pred=0
+     real=1 (HTA)      9      624
+     real=0           21     5725
+
+  Accuracy .........  89.89 %
+  Sensibilidad .....   1.42 %
+  Especificidad ....  99.63 %

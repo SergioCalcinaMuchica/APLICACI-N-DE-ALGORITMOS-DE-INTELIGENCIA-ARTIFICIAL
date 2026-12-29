@@ -1,0 +1,47 @@
+======================================================================
+VALIDACION CRUZADA ESTRATIFICADA (5-fold)
+Regresion logistica  vs  KNN (k=5)
+======================================================================
+
+### Regresion logistica
+  Metricas por fold:
+  fold | accuracy | sensib. | especif.
+  -----+----------+---------+---------
+    1  |  0.8995  | 0.0348  | 0.9948
+    2  |  0.8984  | 0.0363  | 0.9934
+    3  |  0.8975  | 0.0237  | 0.9937
+    4  |  0.8984  | 0.0222  | 0.9948
+    5  |  0.8968  | 0.0253  | 0.9927
+  Accuracy       promedio = 0.8981  (+/- 0.0009)
+  Sensibilidad   promedio = 0.0285  (+/- 0.0059)
+  Especificidad  promedio = 0.9939  (+/- 0.0008)
+  Matriz de confusion acumulada (cada registro predicho 1 vez):
+                   pred=1   pred=0
+      real=1 (HTA)     90     3073
+      real=0          176    28551
+
+### KNN (k=5)
+  Metricas por fold:
+  fold | accuracy | sensib. | especif.
+  -----+----------+---------+---------
+    1  |  0.8972  | 0.0284  | 0.9929
+    2  |  0.8984  | 0.0363  | 0.9934
+    3  |  0.8954  | 0.0379  | 0.9899
+    4  |  0.8974  | 0.0301  | 0.9929
+    5  |  0.8931  | 0.0269  | 0.9883
+  Accuracy       promedio = 0.8963  (+/- 0.0019)
+  Sensibilidad   promedio = 0.0319  (+/- 0.0044)
+  Especificidad  promedio = 0.9915  (+/- 0.0020)
+  Matriz de confusion acumulada (cada registro predicho 1 vez):
+                   pred=1   pred=0
+      real=1 (HTA)    101     3062
+      real=0          245    28482
+
+======================================================================
+COMPARACION (promedio sobre los 5 folds)
+======================================================================
+  Metrica          Regresion logistica      KNN (k=5)
+  ----------------------------------------------
+  Accuracy                 89.81%         89.63%
+  Sensibilidad              2.85%          3.19%
+  Especificidad            99.39%         99.15%
